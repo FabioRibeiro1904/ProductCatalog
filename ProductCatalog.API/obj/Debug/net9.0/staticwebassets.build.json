@@ -1,0 +1,1382 @@
+{
+  "Version": 1,
+  "Hash": "Vb9vHcDRXpJTFHYGSV3iowJgdFl/lhlcrC6HtVvvlYE=",
+  "Source": "ProductCatalog.API",
+  "BasePath": "_content/ProductCatalog.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ProductCatalog.API/wwwroot",
+      "Source": "ProductCatalog.API",
+      "ContentRoot": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/",
+      "BasePath": "_content/ProductCatalog.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/1mdux5itz2-13xywj2ht1.gz",
+      "SourceId": "ProductCatalog.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/ProductCatalog.API",
+      "RelativePath": "index#[.{fingerprint=13xywj2ht1}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "xpxivsxpbv",
+      "Integrity": "NTqOtbdX7SIJ6pOAwQXeDA5HhSC/q67KfPzwxAU619Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/index.html"
+    },
+    {
+      "Identity": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/cde92dztus-wzid2fr9vj.gz",
+      "SourceId": "ProductCatalog.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/ProductCatalog.API",
+      "RelativePath": "login#[.{fingerprint=wzid2fr9vj}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/login.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "qtipr2357q",
+      "Integrity": "jt7uMuRN61dkbG2UPFE+DBe83l47Pev0pD1tSyk3xko=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/login.html"
+    },
+    {
+      "Identity": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/h003yl1shm-clo1fm1ogw.gz",
+      "SourceId": "ProductCatalog.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/ProductCatalog.API",
+      "RelativePath": "admin#[.{fingerprint=clo1fm1ogw}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "ehfps5peoc",
+      "Integrity": "ovq8yb7Jv2lioERrbo0n6Ynj0IOCxl+DgwFLZQy1TJM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.html"
+    },
+    {
+      "Identity": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/vmxe6s4kwj-5axnasiilq.gz",
+      "SourceId": "ProductCatalog.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/ProductCatalog.API",
+      "RelativePath": "admin#[.{fingerprint=5axnasiilq}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "4ojt9a5ri9",
+      "Integrity": "1ClI+scRCE9HUGelCMNHqZA+JGOc4u83vMQ0pJZ991U=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.js"
+    },
+    {
+      "Identity": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.html",
+      "SourceId": "ProductCatalog.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/",
+      "BasePath": "_content/ProductCatalog.API",
+      "RelativePath": "admin#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "clo1fm1ogw",
+      "Integrity": "wMnApyAZBIRIr0nyMXQQU5L94+XOjWk77IjZiS5J0Ro=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/admin.html"
+    },
+    {
+      "Identity": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.js",
+      "SourceId": "ProductCatalog.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/",
+      "BasePath": "_content/ProductCatalog.API",
+      "RelativePath": "admin#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5axnasiilq",
+      "Integrity": "PeKH2DXbrF0t8YGgHYgL3BUsqvYMRcsK7g1YY3fYSsY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/admin.js"
+    },
+    {
+      "Identity": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/index.html",
+      "SourceId": "ProductCatalog.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/",
+      "BasePath": "_content/ProductCatalog.API",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "13xywj2ht1",
+      "Integrity": "/YfYqa53xGlowLXZLLWobVWPfETB2zUvBbs1Td0L8B0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    },
+    {
+      "Identity": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/login.html",
+      "SourceId": "ProductCatalog.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/",
+      "BasePath": "_content/ProductCatalog.API",
+      "RelativePath": "login#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "wzid2fr9vj",
+      "Integrity": "bG/uv2Al14lpqqYZm77lwn5DoxnWm/uzU9rUcoHDpFI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/login.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "admin.5axnasiilq.js",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/vmxe6s4kwj-5axnasiilq.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000213356091"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4686"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1ClI+scRCE9HUGelCMNHqZA+JGOc4u83vMQ0pJZ991U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 18 Aug 2025 19:05:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"PeKH2DXbrF0t8YGgHYgL3BUsqvYMRcsK7g1YY3fYSsY=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5axnasiilq"
+        },
+        {
+          "Name": "label",
+          "Value": "admin.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PeKH2DXbrF0t8YGgHYgL3BUsqvYMRcsK7g1YY3fYSsY="
+        }
+      ]
+    },
+    {
+      "Route": "admin.5axnasiilq.js",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "27941"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PeKH2DXbrF0t8YGgHYgL3BUsqvYMRcsK7g1YY3fYSsY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 18 Aug 2025 19:05:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5axnasiilq"
+        },
+        {
+          "Name": "label",
+          "Value": "admin.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PeKH2DXbrF0t8YGgHYgL3BUsqvYMRcsK7g1YY3fYSsY="
+        }
+      ]
+    },
+    {
+      "Route": "admin.5axnasiilq.js.gz",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/vmxe6s4kwj-5axnasiilq.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4686"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1ClI+scRCE9HUGelCMNHqZA+JGOc4u83vMQ0pJZ991U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 18 Aug 2025 19:05:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5axnasiilq"
+        },
+        {
+          "Name": "label",
+          "Value": "admin.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1ClI+scRCE9HUGelCMNHqZA+JGOc4u83vMQ0pJZ991U="
+        }
+      ]
+    },
+    {
+      "Route": "admin.clo1fm1ogw.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/h003yl1shm-clo1fm1ogw.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000267379679"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3739"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ovq8yb7Jv2lioERrbo0n6Ynj0IOCxl+DgwFLZQy1TJM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:47:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"wMnApyAZBIRIr0nyMXQQU5L94+XOjWk77IjZiS5J0Ro=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "clo1fm1ogw"
+        },
+        {
+          "Name": "label",
+          "Value": "admin.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-wMnApyAZBIRIr0nyMXQQU5L94+XOjWk77IjZiS5J0Ro="
+        }
+      ]
+    },
+    {
+      "Route": "admin.clo1fm1ogw.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "25531"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wMnApyAZBIRIr0nyMXQQU5L94+XOjWk77IjZiS5J0Ro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:47:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "clo1fm1ogw"
+        },
+        {
+          "Name": "label",
+          "Value": "admin.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-wMnApyAZBIRIr0nyMXQQU5L94+XOjWk77IjZiS5J0Ro="
+        }
+      ]
+    },
+    {
+      "Route": "admin.clo1fm1ogw.html.gz",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/h003yl1shm-clo1fm1ogw.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3739"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ovq8yb7Jv2lioERrbo0n6Ynj0IOCxl+DgwFLZQy1TJM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:47:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "clo1fm1ogw"
+        },
+        {
+          "Name": "label",
+          "Value": "admin.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ovq8yb7Jv2lioERrbo0n6Ynj0IOCxl+DgwFLZQy1TJM="
+        }
+      ]
+    },
+    {
+      "Route": "admin.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/h003yl1shm-clo1fm1ogw.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000267379679"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3739"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ovq8yb7Jv2lioERrbo0n6Ynj0IOCxl+DgwFLZQy1TJM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:47:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"wMnApyAZBIRIr0nyMXQQU5L94+XOjWk77IjZiS5J0Ro=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-wMnApyAZBIRIr0nyMXQQU5L94+XOjWk77IjZiS5J0Ro="
+        }
+      ]
+    },
+    {
+      "Route": "admin.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "25531"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wMnApyAZBIRIr0nyMXQQU5L94+XOjWk77IjZiS5J0Ro=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:47:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-wMnApyAZBIRIr0nyMXQQU5L94+XOjWk77IjZiS5J0Ro="
+        }
+      ]
+    },
+    {
+      "Route": "admin.html.gz",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/h003yl1shm-clo1fm1ogw.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3739"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ovq8yb7Jv2lioERrbo0n6Ynj0IOCxl+DgwFLZQy1TJM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:47:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ovq8yb7Jv2lioERrbo0n6Ynj0IOCxl+DgwFLZQy1TJM="
+        }
+      ]
+    },
+    {
+      "Route": "admin.js",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/vmxe6s4kwj-5axnasiilq.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000213356091"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4686"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1ClI+scRCE9HUGelCMNHqZA+JGOc4u83vMQ0pJZ991U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 18 Aug 2025 19:05:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"PeKH2DXbrF0t8YGgHYgL3BUsqvYMRcsK7g1YY3fYSsY=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PeKH2DXbrF0t8YGgHYgL3BUsqvYMRcsK7g1YY3fYSsY="
+        }
+      ]
+    },
+    {
+      "Route": "admin.js",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "27941"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PeKH2DXbrF0t8YGgHYgL3BUsqvYMRcsK7g1YY3fYSsY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 18 Aug 2025 19:05:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PeKH2DXbrF0t8YGgHYgL3BUsqvYMRcsK7g1YY3fYSsY="
+        }
+      ]
+    },
+    {
+      "Route": "admin.js.gz",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/vmxe6s4kwj-5axnasiilq.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4686"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1ClI+scRCE9HUGelCMNHqZA+JGOc4u83vMQ0pJZ991U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 18 Aug 2025 19:05:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1ClI+scRCE9HUGelCMNHqZA+JGOc4u83vMQ0pJZ991U="
+        }
+      ]
+    },
+    {
+      "Route": "index.13xywj2ht1.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/1mdux5itz2-13xywj2ht1.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000152765047"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6545"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NTqOtbdX7SIJ6pOAwQXeDA5HhSC/q67KfPzwxAU619Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:12:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"/YfYqa53xGlowLXZLLWobVWPfETB2zUvBbs1Td0L8B0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "13xywj2ht1"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/YfYqa53xGlowLXZLLWobVWPfETB2zUvBbs1Td0L8B0="
+        }
+      ]
+    },
+    {
+      "Route": "index.13xywj2ht1.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "34913"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/YfYqa53xGlowLXZLLWobVWPfETB2zUvBbs1Td0L8B0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:12:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "13xywj2ht1"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/YfYqa53xGlowLXZLLWobVWPfETB2zUvBbs1Td0L8B0="
+        }
+      ]
+    },
+    {
+      "Route": "index.13xywj2ht1.html.gz",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/1mdux5itz2-13xywj2ht1.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6545"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NTqOtbdX7SIJ6pOAwQXeDA5HhSC/q67KfPzwxAU619Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:12:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "13xywj2ht1"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-NTqOtbdX7SIJ6pOAwQXeDA5HhSC/q67KfPzwxAU619Y="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/1mdux5itz2-13xywj2ht1.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000152765047"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6545"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NTqOtbdX7SIJ6pOAwQXeDA5HhSC/q67KfPzwxAU619Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:12:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"/YfYqa53xGlowLXZLLWobVWPfETB2zUvBbs1Td0L8B0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/YfYqa53xGlowLXZLLWobVWPfETB2zUvBbs1Td0L8B0="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "34913"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/YfYqa53xGlowLXZLLWobVWPfETB2zUvBbs1Td0L8B0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:12:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/YfYqa53xGlowLXZLLWobVWPfETB2zUvBbs1Td0L8B0="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/1mdux5itz2-13xywj2ht1.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6545"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"NTqOtbdX7SIJ6pOAwQXeDA5HhSC/q67KfPzwxAU619Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 23:12:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-NTqOtbdX7SIJ6pOAwQXeDA5HhSC/q67KfPzwxAU619Y="
+        }
+      ]
+    },
+    {
+      "Route": "login.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/cde92dztus-wzid2fr9vj.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000253485425"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3944"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jt7uMuRN61dkbG2UPFE+DBe83l47Pev0pD1tSyk3xko=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 Aug 2025 00:19:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"bG/uv2Al14lpqqYZm77lwn5DoxnWm/uzU9rUcoHDpFI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-bG/uv2Al14lpqqYZm77lwn5DoxnWm/uzU9rUcoHDpFI="
+        }
+      ]
+    },
+    {
+      "Route": "login.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19973"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bG/uv2Al14lpqqYZm77lwn5DoxnWm/uzU9rUcoHDpFI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 Aug 2025 00:19:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-bG/uv2Al14lpqqYZm77lwn5DoxnWm/uzU9rUcoHDpFI="
+        }
+      ]
+    },
+    {
+      "Route": "login.html.gz",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/cde92dztus-wzid2fr9vj.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3944"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jt7uMuRN61dkbG2UPFE+DBe83l47Pev0pD1tSyk3xko=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 Aug 2025 00:19:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jt7uMuRN61dkbG2UPFE+DBe83l47Pev0pD1tSyk3xko="
+        }
+      ]
+    },
+    {
+      "Route": "login.wzid2fr9vj.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/cde92dztus-wzid2fr9vj.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000253485425"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3944"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jt7uMuRN61dkbG2UPFE+DBe83l47Pev0pD1tSyk3xko=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 Aug 2025 00:19:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"bG/uv2Al14lpqqYZm77lwn5DoxnWm/uzU9rUcoHDpFI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wzid2fr9vj"
+        },
+        {
+          "Name": "label",
+          "Value": "login.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-bG/uv2Al14lpqqYZm77lwn5DoxnWm/uzU9rUcoHDpFI="
+        }
+      ]
+    },
+    {
+      "Route": "login.wzid2fr9vj.html",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19973"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bG/uv2Al14lpqqYZm77lwn5DoxnWm/uzU9rUcoHDpFI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 Aug 2025 00:19:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wzid2fr9vj"
+        },
+        {
+          "Name": "label",
+          "Value": "login.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-bG/uv2Al14lpqqYZm77lwn5DoxnWm/uzU9rUcoHDpFI="
+        }
+      ]
+    },
+    {
+      "Route": "login.wzid2fr9vj.html.gz",
+      "AssetFile": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/obj/Debug/net9.0/compressed/cde92dztus-wzid2fr9vj.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3944"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jt7uMuRN61dkbG2UPFE+DBe83l47Pev0pD1tSyk3xko=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 Aug 2025 00:19:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wzid2fr9vj"
+        },
+        {
+          "Name": "label",
+          "Value": "login.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jt7uMuRN61dkbG2UPFE+DBe83l47Pev0pD1tSyk3xko="
+        }
+      ]
+    }
+  ]
+}

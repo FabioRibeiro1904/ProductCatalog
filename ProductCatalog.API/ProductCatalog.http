@@ -1,0 +1,357 @@
+### Product Catalog API - Dapper Edition
+### Base URL: https://localhost:7169
+
+### Variables
+@baseUrl = https://localhost:7169
+@token = your_jwt_token_here
+
+### ===== HEALTH CHECK =====
+
+### Health Check
+GET {{baseUrl}}/health
+
+### ===== AUTHENTICATION =====
+
+### Login (Get JWT Token)
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "Admin123!"
+}
+
+### ===== PRODUCTS - READ OPERATIONS =====
+
+### Get All Products
+GET {{baseUrl}}/api/products
+Authorization: Bearer {{token}}
+
+### Get Product by ID
+GET {{baseUrl}}/api/products/1
+Authorization: Bearer {{token}}
+
+### Get Products with Pagination and Filters
+GET {{baseUrl}}/api/products/paged?page=1&pageSize=5&sortBy=Name&sortDirection=ASC
+Authorization: Bearer {{token}}
+
+### Get Products with Name Filter
+GET {{baseUrl}}/api/products/paged?name=iPhone&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Get Products with Price Range Filter
+GET {{baseUrl}}/api/products/paged?minPrice=100&maxPrice=1000&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Get Products with Multiple Filters
+GET {{baseUrl}}/api/products/paged?name=Phone&categoryId=2&minPrice=1000&maxPrice=8000&brand=Apple&page=1&pageSize=5&sortBy=Price&sortDirection=DESC
+Authorization: Bearer {{token}}
+
+### Get Products by Category
+GET {{baseUrl}}/api/products/category/2
+Authorization: Bearer {{token}}
+
+### Get Products - In Stock Only
+GET {{baseUrl}}/api/products/paged?inStock=true&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### ===== PRODUCTS - WRITE OPERATIONS =====
+
+### Create New Product
+POST {{baseUrl}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "iPhone 16 Pro Max",
+  "description": "Smartphone Apple iPhone 16 Pro Max 512GB Titanium Natural",
+  "price": 7999.99,
+  "stockQuantity": 15,
+  "sku": "IPH16PM512",
+  "categoryId": 2,
+  "brand": "Apple",
+  "weight": 0.227,
+  "dimensions": "159.9 x 76.7 x 8.25 mm",
+  "imageUrl": "https://example.com/iphone16promax.jpg"
+}
+
+### Create Another Product
+POST {{baseUrl}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Samsung Galaxy S24 Ultra",
+  "description": "Smartphone Samsung Galaxy S24 Ultra 1TB Titanium Black",
+  "price": 6499.99,
+  "stockQuantity": 20,
+  "sku": "SGS24U1TB",
+  "categoryId": 2,
+  "brand": "Samsung",
+  "weight": 0.232,
+  "dimensions": "162.3 x 79.0 x 8.6 mm"
+}
+
+### Create Product - Electronics Category
+POST {{baseUrl}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "MacBook Air M3",
+  "description": "Laptop Apple MacBook Air 13 polegadas M3 16GB 512GB",
+  "price": 9999.99,
+  "stockQuantity": 10,
+  "sku": "MBAM3512",
+  "categoryId": 3,
+  "brand": "Apple",
+  "weight": 1.24,
+  "dimensions": "30.41 x 21.5 x 1.13 cm"
+}
+
+### Update Existing Product
+PUT {{baseUrl}}/api/products/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "iPhone 15 Pro - Updated",
+  "description": "Smartphone Apple iPhone 15 Pro 128GB Space Black - Updated Description",
+  "price": 4799.99,
+  "stockQuantity": 45,
+  "categoryId": 2,
+  "isActive": true,
+  "brand": "Apple",
+  "weight": 0.187,
+  "dimensions": "146.6 x 70.6 x 8.25 mm",
+  "imageUrl": "https://example.com/iphone15pro-updated.jpg"
+}
+
+### Update Product - Price Change
+PUT {{baseUrl}}/api/products/2
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Samsung Galaxy S24",
+  "description": "Smartphone Samsung Galaxy S24 256GB Phantom Black",
+  "price": 3299.99,
+  "stockQuantity": 35,
+  "categoryId": 2,
+  "isActive": true,
+  "brand": "Samsung"
+}
+
+### Delete Product (Soft Delete)
+DELETE {{baseUrl}}/api/products/10
+Authorization: Bearer {{token}}
+
+### ===== CATEGORIES =====
+
+### Get All Categories
+GET {{baseUrl}}/api/categories
+Authorization: Bearer {{token}}
+
+### Get Category by ID
+GET {{baseUrl}}/api/categories/1
+Authorization: Bearer {{token}}
+
+### Get Categories with Pagination
+GET {{baseUrl}}/api/categories/paged?page=1&pageSize=5
+Authorization: Bearer {{token}}
+
+### Create New Category
+POST {{baseUrl}}/api/categories
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Gaming",
+  "description": "Produtos para jogos e entretenimento",
+  "parentCategoryId": 1,
+  "imageUrl": "https://example.com/gaming.jpg"
+}
+
+### Create Root Category
+POST {{baseUrl}}/api/categories
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Esportes",
+  "description": "Artigos esportivos e fitness",
+  "imageUrl": "https://example.com/sports.jpg"
+}
+
+### Update Category
+PUT {{baseUrl}}/api/categories/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Eletrônicos e Tecnologia",
+  "description": "Produtos eletrônicos, gadgets e tecnologia em geral",
+  "isActive": true,
+  "imageUrl": "https://example.com/electronics-updated.jpg"
+}
+
+### Delete Category
+DELETE {{baseUrl}}/api/categories/11
+Authorization: Bearer {{token}}
+
+### ===== ERROR TESTING =====
+
+### Test - Product Not Found
+GET {{baseUrl}}/api/products/999
+Authorization: Bearer {{token}}
+
+### Test - Invalid Product Creation (Missing Required Fields)
+POST {{baseUrl}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "",
+  "price": -100,
+  "stockQuantity": -5
+}
+
+### Test - Duplicate SKU
+POST {{baseUrl}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Test Product",
+  "description": "Test Description",
+  "price": 99.99,
+  "stockQuantity": 10,
+  "sku": "IPH15P128",
+  "categoryId": 2
+}
+
+### Test - Invalid Category ID
+POST {{baseUrl}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Test Product",
+  "description": "Test Description",
+  "price": 99.99,
+  "stockQuantity": 10,
+  "sku": "TESTSKU001",
+  "categoryId": 999
+}
+
+### Test - Unauthorized Access (No Token)
+GET {{baseUrl}}/api/products
+
+### Test - Invalid Token
+GET {{baseUrl}}/api/products
+Authorization: Bearer invalid_token_here
+
+### ===== PERFORMANCE TESTING =====
+
+### Large Dataset Query
+GET {{baseUrl}}/api/products/paged?page=1&pageSize=50&sortBy=CreatedAt&sortDirection=DESC
+Authorization: Bearer {{token}}
+
+### Complex Filter Query
+GET {{baseUrl}}/api/products/paged?name=a&minPrice=50&maxPrice=5000&inStock=true&sortBy=Price&sortDirection=ASC&page=1&pageSize=20
+Authorization: Bearer {{token}}
+
+### Multiple Category Products
+GET {{baseUrl}}/api/products/category/1
+Authorization: Bearer {{token}}
+
+### ===== BULK OPERATIONS TEST DATA =====
+
+### Create Multiple Products for Testing
+POST {{baseUrl}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Nintendo Switch OLED",
+  "description": "Console Nintendo Switch OLED 64GB Neon",
+  "price": 1899.99,
+  "stockQuantity": 30,
+  "sku": "NSW-OLED64",
+  "categoryId": 1,
+  "brand": "Nintendo"
+}
+
+###
+POST {{baseUrl}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "PlayStation 5",
+  "description": "Console Sony PlayStation 5 825GB",
+  "price": 2999.99,
+  "stockQuantity": 15,
+  "sku": "PS5-825GB",
+  "categoryId": 1,
+  "brand": "Sony"
+}
+
+###
+POST {{baseUrl}}/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Xbox Series X",
+  "description": "Console Microsoft Xbox Series X 1TB",
+  "price": 2799.99,
+  "stockQuantity": 20,
+  "sku": "XSX-1TB",
+  "categoryId": 1,
+  "brand": "Microsoft"
+}
+
+### ===== ANALYTICS & REPORTING =====
+
+### Get Products Summary by Category
+GET {{baseUrl}}/api/products/paged?categoryId=1&page=1&pageSize=100
+Authorization: Bearer {{token}}
+
+### Get High-Value Products
+GET {{baseUrl}}/api/products/paged?minPrice=1000&sortBy=Price&sortDirection=DESC&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Get Low Stock Products
+GET {{baseUrl}}/api/products/paged?stockQuantity=0&page=1&pageSize=20
+Authorization: Bearer {{token}}
+
+### Get Recently Added Products
+GET {{baseUrl}}/api/products/paged?sortBy=CreatedAt&sortDirection=DESC&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### ===== SEARCH VARIATIONS =====
+
+### Search by Brand
+GET {{baseUrl}}/api/products/paged?brand=Apple&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Search by Multiple Brands (requires multiple requests)
+GET {{baseUrl}}/api/products/paged?brand=Samsung&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Search with Partial Name Match
+GET {{baseUrl}}/api/products/paged?name=Pro&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Price Range Searches
+GET {{baseUrl}}/api/products/paged?minPrice=3000&maxPrice=8000&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+###
+GET {{baseUrl}}/api/products/paged?maxPrice=500&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+###
+GET {{baseUrl}}/api/products/paged?minPrice=5000&page=1&pageSize=10
+Authorization: Bearer {{token}}

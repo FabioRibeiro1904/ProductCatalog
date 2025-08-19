@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog - Amazon Style</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "Amazon Ember", Arial, sans-serif;
+            background-color: #f3f3f3;
+            color: #0f1111;
+        }
+        
+        .amazon-header {
+            background-color: #232f3e;
+            color: white;
+            padding: 0.5rem 1rem;
+        }
+        
+        .amazon-nav {
+            background-color: #37475a;
+            padding: 0.5rem 1rem;
+            color: white;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #ff9900;
+        }
+        
+        .search-bar {
+            display: flex;
+            flex: 1;
+            max-width: 600px;
+            margin: 0 1rem;
+        }
+        
+        .search-input {
+            flex: 1;
+            padding: 0.5rem;
+            border: none;
+            border-radius: 4px 0 0 4px;
+            outline: none;
+        }
+        
+        .search-btn {
+            background-color: #ff9900;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            color: #0f1111;
+        }
+        
+        .search-btn:hover {
+            background-color: #e47911;
+        }
+        
+        .header-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .user-menu {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 0.5rem;
+        }
+        
+        .product-title {
+            font-size: 1rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            line-height: 1.3;
+        }
+        
+        .product-price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #b12704;
+            margin-bottom: 0.5rem;
+        }
+        
+        .product-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stars {
+            color: #ff9900;
+        }
+        
+        .add-to-cart {
+            background-color: #ff9900;
+            color: #0f1111;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+        }
+        
+        .add-to-cart:hover {
+            background-color: #e47911;
+        }
+        
+        .filters {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+        
+        .filter-row {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        
+        .filter-group label {
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .filter-group input,
+        .filter-group select {
+            padding: 0.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            outline: none;
+        }
+        
+        .filter-group input:focus,
+        .filter-group select:focus {
+            border-color: #ff9900;
+        }
+        
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 2rem;
+        }
+        
+        .pagination button {
+            padding: 0.5rem 1rem;
+            border: 1px solid #ddd;
+            background: white;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        
+        .pagination button.active {
+            background-color: #ff9900;
+            color: white;
+            border-color: #ff9900;
+        }
+        
+        .pagination button:hover:not(.active) {
+            background-color: #f3f3f3;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .error {
+            background-color: #ffebee;
+            border: 1px solid #f44336;
+            color: #c62828;
+            padding: 1rem;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+        }
+        
+        .category-nav {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            overflow-x: auto;
+            padding-bottom: 0.5rem;
+        }
+        
+        .category-item {
+            white-space: nowrap;
+            padding: 0.5rem 1rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        
+        .category-item:hover,
+        .category-item.active {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .stock-badge {
+            display: inline-block;
+            padding: 0.2rem 0.5rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .stock-in {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        
+        .stock-low {
+            background-color: #fff3cd;
+            color: #856404;
+        }
+        
+        .stock-out {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        
+        @media (max-width: 768px) {
+            .header-top {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .search-bar {
+                margin: 0;
+                width: 100%;
+            }
+            
+            .filter-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .product-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+        }
+        
+        .footer {
+            background-color: #232f3e;
+            color: white;
+            padding: 2rem 1rem 1rem;
+            margin-top: 3rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        
+        .footer-links a:hover {
+            color: #ff9900;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect, useCallback } = React;
+
+        const API_BASE_URL = 'http://localhost:5000/api';
+        
+        const apiService = {
+            async getProducts(filters = {}) {
+                const params = new URLSearchParams();
+                Object.entries(filters).forEach(([key, value]) => {
+                    if (value !== null && value !== undefined && value !== '') {
+                        params.append(key, value);
+                    }
+                });
+                
+                const response = await axios.get(`${API_BASE_URL}/products/paged?${params}`);
+                return response.data;
+            },
+            
+            async getCategories() {
+                const response = await axios.get(`${API_BASE_URL}/categories`);
+                return response.data;
+            },
+            
+            async getProductById(id) {
+                const response = await axios.get(`${API_BASE_URL}/products/${id}`);
+                return response.data;
+            }
+        };
+
+        const formatPrice = (price) => {
+            return new Intl.NumberFormat('pt-BR', {
+                style: 'currency',
+                currency: 'BRL'
+            }).format(price);
+        };
+
+        const getStockStatus = (quantity) => {
+            if (quantity === 0) return { status: 'out', text: 'Fora de estoque', class: 'stock-out' };
+            if (quantity <= 5) return { status: 'low', text: 'Estoque baixo', class: 'stock-low' };
+            return { status: 'in', text: 'Em estoque', class: 'stock-in' };
+        };
+
+        const Header = ({ searchTerm, setSearchTerm, onSearch }) => {
+            return (
+                <header className="amazon-header">
+                    <div className="header-top">
+                        <div className="logo">
+                            <i className="fab fa-amazon"></i> ProductCatalog
+                        </div>
+                        <div className="search-bar">
+                            <input
+                                type="text"
+                                className="search-input"
+                                placeholder="Pesquisar produtos..."
+                                value={searchTerm}
+                                onChange={(e) => setSearchTerm(e.target.value)}
+                                onKeyPress={(e) => e.key === 'Enter' && onSearch()}
+                            />
+                            <button className="search-btn" onClick={onSearch}>
+                                <i className="fas fa-search"></i>
+                            </button>
+                        </div>
+                        <div className="user-menu">
+                            <span><i className="fas fa-user"></i> Conta</span>
+                            <span><i className="fas fa-shopping-cart"></i> Carrinho</span>
+                        </div>
+                    </div>
+                </header>
+            );
+        };
+
+        const Footer = () => {
+            return (
+                <footer className="footer">
+                    <div className="footer-content">
+                        <div className="footer-links">
+                            <a href="#about">Sobre Nós</a>
+                            <a href="#contact">Contato</a>
+                            <a href="#privacy">Política de Privacidade</a>
+                            <a href="#terms">Termos de Uso</a>
+                            <a href="#help">Ajuda</a>
+                        </div>
+                        <div style={{ borderTop: '1px solid #444', paddingTop: '1rem', color: '#ccc', fontSize: '0.9rem' }}>
+                            <p>&copy; 2025 ProductCatalog. Desenvolvido com ❤️ usando ASP.NET Core + React</p>
+                            <p style={{ marginTop: '0.5rem', fontSize: '0.8rem' }}>
+                                <i className="fas fa-code"></i> API com Dapper + SQLite | 
+                                <i className="fab fa-react"></i> Frontend React | 
+                                <i className="fas fa-palette"></i> Design inspirado na Amazon
+                            </p>
+                        </div>
+                    </div>
+                </footer>
+            );
+        };
+
+        const CategoryNav = ({ categories, selectedCategory, onCategorySelect }) => {
+            return (
+                <nav className="amazon-nav">
+                    <div className="category-nav">
+                        <div 
+                            className={`category-item ${!selectedCategory ? 'active' : ''}`}
+                            onClick={() => onCategorySelect(null)}
+                        >
+                            Todas as Categorias
+                        </div>
+                        {categories.map(category => (
+                            <div
+                                key={category.id}
+                                className={`category-item ${selectedCategory === category.id ? 'active' : ''}`}
+                                onClick={() => onCategorySelect(category.id)}
+                            >
+                                {category.name}
+                            </div>
+                        ))}
+                    </div>
+                </nav>
+            );
+        };
+
+        const Filters = ({ filters, setFilters, onApplyFilters }) => {
+            const handleFilterChange = (key, value) => {
+                setFilters(prev => ({ ...prev, [key]: value }));
+            };
+
+            return (
+                <div className="filters">
+                    <div className="filter-row">
+                        <div className="filter-group">
+                            <label>Preço Mínimo</label>
+                            <input
+                                type="number"
+                                value={filters.minPrice || ''}
+                                onChange={(e) => handleFilterChange('minPrice', e.target.value)}
+                                placeholder="R$ 0,00"
+                            />
+                        </div>
+                        <div className="filter-group">
+                            <label>Preço Máximo</label>
+                            <input
+                                type="number"
+                                value={filters.maxPrice || ''}
+                                onChange={(e) => handleFilterChange('maxPrice', e.target.value)}
+                                placeholder="R$ 1000,00"
+                            />
+                        </div>
+                        <div className="filter-group">
+                            <label>Marca</label>
+                            <input
+                                type="text"
+                                value={filters.brand || ''}
+                                onChange={(e) => handleFilterChange('brand', e.target.value)}
+                                placeholder="Digite a marca"
+                            />
+                        </div>
+                        <div className="filter-group">
+                            <label>Ordenar por</label>
+                            <select
+                                value={filters.sortBy || 'Name'}
+                                onChange={(e) => handleFilterChange('sortBy', e.target.value)}
+                            >
+                                <option value="Name">Nome</option>
+                                <option value="Price">Preço</option>
+                                <option value="CreatedAt">Data de Criação</option>
+                                <option value="StockQuantity">Estoque</option>
+                            </select>
+                        </div>
+                        <div className="filter-group">
+                            <label>Direção</label>
+                            <select
+                                value={filters.sortDirection || 'ASC'}
+                                onChange={(e) => handleFilterChange('sortDirection', e.target.value)}
+                            >
+                                <option value="ASC">Crescente</option>
+                                <option value="DESC">Decrescente</option>
+                            </select>
+                        </div>
+                        <div className="filter-group">
+                            <label>&nbsp;</label>
+                            <button
+                                type="button"
+                                className="add-to-cart"
+                                onClick={onApplyFilters}
+                            >
+                                Aplicar Filtros
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            );
+        };
+
+        const ProductCard = ({ product }) => {
+            const stockInfo = getStockStatus(product.stockQuantity);
+            const [imageError, setImageError] = useState(false);
+            const [imageLoading, setImageLoading] = useState(true);
+            
+            const rating = React.useMemo(() => {
+            }, [product.id]);
+            
+            const reviewCount = React.useMemo(() => {
+            }, [product.id]);
+            
+            const handleImageLoad = () => {
+                setImageLoading(false);
+            };
+            
+            const handleImageError = () => {
+                setImageError(true);
+                setImageLoading(false);
+            };
+            
+            const getImageUrl = () => {
+                if (imageError || !product.imageUrl) {
+                    return `https://via.placeholder.com/250x200/f0f0f0/666666?text=${encodeURIComponent(product.name.substring(0, 20))}`;
+                }
+                return product.imageUrl;
+            };
+            
+            return (
+                <div className="product-card">
+                    <div style={{ position: 'relative', marginBottom: '0.5rem' }}>
+                        {imageLoading && (
+                            <div style={{
+                                position: 'absolute',
+                                top: '50%',
+                                left: '50%',
+                                transform: 'translate(-50%, -50%)',
+                                zIndex: 1
+                            }}>
+                                <i className="fas fa-spinner fa-spin" style={{ color: '#ff9900' }}></i>
+                            </div>
+                        )}
+                        <img
+                            src={getImageUrl()}
+                            alt={product.name}
+                            className="product-image"
+                            onLoad={handleImageLoad}
+                            onError={handleImageError}
+                            style={{ opacity: imageLoading ? 0.3 : 1 }}
+                        />
+                        {product.stockQuantity <= 5 && product.stockQuantity > 0 && (
+                            <div style={{
+                                position: 'absolute',
+                                top: '0.5rem',
+                                right: '0.5rem',
+                                background: '#ff6b6b',
+                                color: 'white',
+                                padding: '0.25rem 0.5rem',
+                                borderRadius: '4px',
+                                fontSize: '0.8rem',
+                                fontWeight: 'bold'
+                            }}>
+                                Últimas {product.stockQuantity}!
+                            </div>
+                        )}
+                    </div>
+                    
+                    <h3 className="product-title" title={product.name}>
+                        {product.name.length > 60 ? product.name.substring(0, 60) + '...' : product.name}
+                    </h3>
+                    
+                    <div className="product-rating">
+                        <div className="stars">
+                            {[...Array(5)].map((_, i) => (
+                                <i 
+                                    key={i} 
+                                    className={`fa${parseFloat(rating) > i ? 's' : 'r'} fa-star`}
+                                    style={{ color: parseFloat(rating) > i ? '#ff9900' : '#ddd' }}
+                                ></i>
+                            ))}
+                        </div>
+                        <span style={{ color: '#0066c0', fontSize: '0.9rem' }}>
+                            {rating} ({reviewCount.toLocaleString()})
+                        </span>
+                    </div>
+                    
+                    <div className="product-price">
+                        {formatPrice(product.price)}
+                        {product.price > 1000 && (
+                            <div style={{ fontSize: '0.8rem', color: '#666', marginTop: '0.25rem' }}>
+                                ou 12x de {formatPrice(product.price / 12)} sem juros
+                            </div>
+                        )}
+                    </div>
+                    
+                    <div style={{ marginBottom: '0.5rem' }}>
+                        <span className={`stock-badge ${stockInfo.class}`}>
+                            {stockInfo.text}
+                        </span>
+                        {product.stockQuantity > 0 && product.stockQuantity <= 10 && (
+                            <div style={{ fontSize: '0.8rem', color: '#d69e2e', marginTop: '0.25rem' }}>
+                                Apenas {product.stockQuantity} em estoque!
+                            </div>
+                        )}
+                    </div>
+                    
+                    {product.brand && (
+                        <div style={{ fontSize: '0.9rem', color: '#666', marginBottom: '0.5rem' }}>
+                            <strong>Marca:</strong> {product.brand}
+                        </div>
+                    )}
+                    
+                    {product.description && (
+                        <div style={{ 
+                            fontSize: '0.85rem', 
+                            color: '#666', 
+                            marginBottom: '0.75rem',
+                            lineHeight: '1.3',
+                            maxHeight: '3.9rem',
+                            overflow: 'hidden'
+                        }}>
+                            {product.description.length > 100 ? 
+                                product.description.substring(0, 100) + '...' : 
+                                product.description
+                            }
+                        </div>
+                    )}
+                    
+                    <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
+                        <button 
+                            className="add-to-cart"
+                            disabled={product.stockQuantity === 0}
+                            style={product.stockQuantity === 0 ? { 
+                                backgroundColor: '#ccc', 
+                                cursor: 'not-allowed',
+                                flex: 1
+                            } : { flex: 1 }}
+                            onClick={() => {
+                                if (product.stockQuantity > 0) {
+                                    alert(`${product.name} adicionado ao carrinho!`);
+                                }
+                            }}
+                        >
+                            {product.stockQuantity === 0 ? 'Indisponível' : 'Adicionar ao Carrinho'}
+                        </button>
+                        
+                        <button 
+                            style={{
+                                background: 'none',
+                                border: '2px solid #ff9900',
+                                color: '#ff9900',
+                                padding: '0.5rem',
+                                borderRadius: '4px',
+                                cursor: 'pointer',
+                                fontSize: '1rem',
+                                display: 'flex',
+                                alignItems: 'center',
+                                justifyContent: 'center'
+                            }}
+                            title="Adicionar à lista de desejos"
+                            onClick={() => alert(`${product.name} adicionado à lista de desejos!`)}
+                        >
+                            <i className="far fa-heart"></i>
+                        </button>
+                    </div>
+                    
+                    {product.price > 100 && (
+                        <div style={{ 
+                            marginTop: '0.5rem', 
+                            padding: '0.25rem', 
+                            background: '#e6f3ff', 
+                            borderRadius: '4px',
+                            textAlign: 'center',
+                            fontSize: '0.8rem',
+                            color: '#0066c0'
+                        }}>
+                            <i className="fas fa-truck" style={{ marginRight: '0.25rem' }}></i>
+                            Frete GRÁTIS
+                        </div>
+                    )}
+                </div>
+            );
+        };
+
+        const Pagination = ({ currentPage, totalPages, onPageChange }) => {
+            const pages = [];
+            const maxPagesToShow = 5;
+            
+            let startPage = Math.max(1, currentPage - Math.floor(maxPagesToShow / 2));
+            let endPage = Math.min(totalPages, startPage + maxPagesToShow - 1);
+            
+            if (endPage - startPage + 1 < maxPagesToShow) {
+                startPage = Math.max(1, endPage - maxPagesToShow + 1);
+            }
+            
+            for (let i = startPage; i <= endPage; i++) {
+                pages.push(i);
+            }
+            
+            return (
+                <div className="pagination">
+                    {currentPage > 1 && (
+                        <button onClick={() => onPageChange(currentPage - 1)}>
+                            <i className="fas fa-chevron-left"></i>
+                        </button>
+                    )}
+                    
+                    {pages.map(page => (
+                        <button
+                            key={page}
+                            className={page === currentPage ? 'active' : ''}
+                            onClick={() => onPageChange(page)}
+                        >
+                            {page}
+                        </button>
+                    ))}
+                    
+                    {currentPage < totalPages && (
+                        <button onClick={() => onPageChange(currentPage + 1)}>
+                            <i className="fas fa-chevron-right"></i>
+                        </button>
+                    )}
+                </div>
+            );
+        };
+
+        const App = () => {
+            const [products, setProducts] = useState([]);
+            const [categories, setCategories] = useState([]);
+            const [loading, setLoading] = useState(true);
+            const [error, setError] = useState(null);
+            const [searchTerm, setSearchTerm] = useState('');
+            const [selectedCategory, setSelectedCategory] = useState(null);
+            const [filters, setFilters] = useState({
+                page: 1,
+                pageSize: 12,
+                sortBy: 'Name',
+                sortDirection: 'ASC'
+            });
+            const [pagination, setPagination] = useState({
+                totalCount: 0,
+                totalPages: 0,
+                currentPage: 1
+            });
+
+            const loadProducts = useCallback(async (newFilters = {}) => {
+                try {
+                    setLoading(true);
+                    setError(null);
+                    
+                    const finalFilters = {
+                        ...filters,
+                        ...newFilters,
+                        name: searchTerm || undefined,
+                        categoryId: selectedCategory || undefined
+                    };
+
+                    const response = await apiService.getProducts(finalFilters);
+                    
+                    if (response.success) {
+                        setProducts(response.data.items);
+                        setPagination({
+                            totalCount: response.data.totalCount,
+                            totalPages: response.data.totalPages,
+                            currentPage: response.data.page
+                        });
+                    } else {
+                        setError(response.message || 'Erro ao carregar produtos');
+                    }
+                } catch (err) {
+                    setError('Erro ao conectar com o servidor: ' + err.message);
+                } finally {
+                    setLoading(false);
+                }
+            }, [filters, searchTerm, selectedCategory]);
+
+            const loadCategories = useCallback(async () => {
+                try {
+                    const response = await apiService.getCategories();
+                    if (response.success) {
+                        setCategories(response.data);
+                    }
+                } catch (err) {
+                    console.error('Erro ao carregar categorias:', err);
+                }
+            }, []);
+
+            useEffect(() => {
+                loadCategories();
+            }, [loadCategories]);
+
+            useEffect(() => {
+                loadProducts();
+            }, [loadProducts]);
+
+            const handleSearch = () => {
+                setFilters(prev => ({ ...prev, page: 1 }));
+                loadProducts({ page: 1 });
+            };
+
+            const handleCategorySelect = (categoryId) => {
+                setSelectedCategory(categoryId);
+                setFilters(prev => ({ ...prev, page: 1 }));
+            };
+
+            const handleApplyFilters = () => {
+                setFilters(prev => ({ ...prev, page: 1 }));
+                loadProducts({ page: 1 });
+            };
+
+            const handlePageChange = (page) => {
+                setFilters(prev => ({ ...prev, page }));
+                loadProducts({ page });
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            };
+
+            return (
+                <div>
+                    <Header
+                        searchTerm={searchTerm}
+                        setSearchTerm={setSearchTerm}
+                        onSearch={handleSearch}
+                    />
+                    
+                    <CategoryNav
+                        categories={categories}
+                        selectedCategory={selectedCategory}
+                        onCategorySelect={handleCategorySelect}
+                    />
+
+                    <div className="container">
+                        <Filters
+                            filters={filters}
+                            setFilters={setFilters}
+                            onApplyFilters={handleApplyFilters}
+                        />
+
+                        {error && (
+                            <div className="error">
+                                <i className="fas fa-exclamation-triangle"></i> {error}
+                            </div>
+                        )}
+
+                        {loading ? (
+                            <div className="loading">
+                                <i className="fas fa-spinner fa-spin" style={{ fontSize: '2rem', color: '#ff9900' }}></i>
+                                <p>Carregando produtos...</p>
+                            </div>
+                        ) : (
+                            <>
+                                <div style={{ marginBottom: '1rem', color: '#666' }}>
+                                    Mostrando {products.length} de {pagination.totalCount} produtos
+                                    {selectedCategory && (
+                                        <span style={{ marginLeft: '0.5rem', color: '#ff9900' }}>
+                                            na categoria selecionada
+                                        </span>
+                                    )}
+                                </div>
+                                
+                                <div className="product-grid">
+                                    {products.map(product => (
+                                        <ProductCard key={product.id} product={product} />
+                                    ))}
+                                </div>
+
+                                {products.length === 0 && !loading && (
+                                    <div style={{ textAlign: 'center', padding: '2rem', color: '#666' }}>
+                                        <i className="fas fa-box-open" style={{ fontSize: '3rem', marginBottom: '1rem' }}></i>
+                                        <p>Nenhum produto encontrado</p>
+                                        <p style={{ fontSize: '0.9rem', marginTop: '0.5rem' }}>
+                                            Tente ajustar os filtros ou buscar por outros termos
+                                        </p>
+                                    </div>
+                                )}
+
+                                {pagination.totalPages > 1 && (
+                                    <Pagination
+                                        currentPage={pagination.currentPage}
+                                        totalPages={pagination.totalPages}
+                                        onPageChange={handlePageChange}
+                                    />
+                                )}
+                            </>
+                        )}
+                    </div>
+                    
+                    <Footer />
+                </div>
+            );
+        };
+
+        ReactDOM.render(<App />, document.getElementById('root'));
+    </script>
+</body>
+</html>

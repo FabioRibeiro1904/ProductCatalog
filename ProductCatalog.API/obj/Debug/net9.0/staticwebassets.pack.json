@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.html",
+      "PackagePath": "staticwebassets/admin.html"
+    },
+    {
+      "Id": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/admin.js",
+      "PackagePath": "staticwebassets/admin.js"
+    },
+    {
+      "Id": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/Users/fabiolucioribeiro/Portifolio/Projetos/06-dapper-product-api/ProductCatalog.API/wwwroot/login.html",
+      "PackagePath": "staticwebassets/login.html"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.ProductCatalog.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.ProductCatalog.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.build.ProductCatalog.API.props",
+      "PackagePath": "build\\ProductCatalog.API.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.ProductCatalog.API.props",
+      "PackagePath": "buildMultiTargeting\\ProductCatalog.API.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.ProductCatalog.API.props",
+      "PackagePath": "buildTransitive\\ProductCatalog.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
